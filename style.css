@@ -128,7 +128,7 @@ h3 {
   margin-top: 10px;
   margin-bottom: 0;
   font-size: 1.5em;
-  text-transform: lowercase;
+  text-transform: none;
   color: #283593;
 }
 
